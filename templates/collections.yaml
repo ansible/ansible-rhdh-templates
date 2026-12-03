@@ -13,7 +13,7 @@ metadata:
 spec:
   owner: ansible-authors
   system: ansible
-  type: service
+  type: automation-template
   parameters:
     - title: Provide information about the new component
       required:

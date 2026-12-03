@@ -13,7 +13,7 @@ metadata:
     - intermediate
 spec:
   owner: RedHat
-  type: service
+  type: automation-template
 
   parameters:
     - title: Project data
