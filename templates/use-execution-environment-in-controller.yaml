@@ -12,7 +12,7 @@ metadata:
     - aap-operations
 spec:
   owner: RedHat
-  type: service
+  type: automation-template
   formDecorators:
     - id: ansible.aap-user-token
   parameters:
